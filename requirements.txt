@@ -4,5 +4,5 @@
 # and, optionally, by a contributor who wants local checks to match CI exactly
 # (see DEVELOPMENT.md).
 ruff==0.17.6
-coverage==7.17.3
+coverage==7.17.5
 pymarkdownlnt==0.9.42
